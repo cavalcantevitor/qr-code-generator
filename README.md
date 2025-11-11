@@ -31,4 +31,6 @@ It provides a quick way to create QR codes for links, text, or any custom data.
 ## Resources
 
 - qrcode Python Library Documentation: [https://pypi.org/project/qrcode/](https://pypi.org/project/qrcode/)
+- Python `time` Module Documentation: [https://docs.python.org/3/library/time.html](https://docs.python.org/3/library/time.html)
+
 
