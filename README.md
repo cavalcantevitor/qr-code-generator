@@ -1,4 +1,4 @@
-# QR Code Generator Script
+# Python QR Code Generator Script
 
 ## Description
 
